@@ -1,0 +1,8 @@
+.venv/
+.venv_py313_backup/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+outputs/*.png
+outputs/*.pdf
